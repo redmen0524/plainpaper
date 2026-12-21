@@ -1,8 +1,19 @@
 # Deploying the PlainPaper MCP server
 
-Status: PREPARED, NOT DEPLOYED. No host account has been created and
-nothing is running anywhere. This file is the runbook for when Rajesh
-gives the deploy go-ahead.
+Status: DEPLOYED — live on Cloudflare Workers since Dec 21, 2026.
+Endpoint: https://plainpaper-mcp.redmen0524.workers.dev (POST /mcp,
+GET /health). Deployed from the GitHub repo redmen0524/plainpaper via
+Workers Builds (`wrangler.toml` at repo root; Worker code is the
+JavaScript port in `cloudflare/worker.js`, verified against the Python
+self-test cases 16/16). Note: the Python `server.py` remains the
+reference implementation; the Worker is what actually runs.
+
+Deployment history (Dec 21, 2026): Render was tried first — its free
+tier now requires a payment card on file before creating any service,
+and no card was added. Hugging Face was tried second — Docker Spaces
+now require a paid PRO plan. Cloudflare Workers' free tier needed no
+card and does not sleep when idle. The Render and HF configs in this
+folder are kept as fallbacks only.
 
 The server (`../mcp/server.py`) is Python standard library only and
 now speaks two transports:

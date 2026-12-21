@@ -16,9 +16,9 @@ Status: NOT submitted. Prepared from the Paperwork Suite spec v1
    Requirements to have ready:
    - Remote HTTPS server URL (the deployed endpoint, not localhost).
      Until deployment, every packaging file uses the one shared
-     placeholder `https://REPLACE-WITH-DEPLOYED-ENDPOINT.example/mcp`
+     placeholder `https://plainpaper-mcp.redmen0524.workers.dev/mcp`
      (see `../chatgpt/mcp.json`); at submission time replace
-     `REPLACE-WITH-DEPLOYED-ENDPOINT` with the real deployed host
+     `plainpaper-mcp.redmen0524.workers.dev` with the real deployed host
      everywhere — deploy steps are in `../../deploy/DEPLOY.md`.
    - A title and a read-only or destructive annotation on every tool —
      done: all three tools in `../../mcp/tools.json` carry
