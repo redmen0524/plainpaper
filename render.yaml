@@ -1,0 +1,14 @@
+# Render blueprint for the PlainPaper MCP server (free web service).
+# Place this file at the repository root when deploying, or point
+# Render at it from the dashboard. Build uses the Dockerfile in this
+# folder's sibling location — set the Docker build context to the
+# repository root and the Dockerfile path to deploy/Dockerfile.
+services:
+  - type: web
+    name: plainpaper-mcp
+    plan: free
+    env: docker
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    # Render injects $PORT; server.py --http honours it automatically.

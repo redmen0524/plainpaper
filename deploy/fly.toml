@@ -1,0 +1,28 @@
+# Fly.io config for the PlainPaper MCP server.
+# App name is a placeholder — change it if "plainpaper-mcp" is taken
+# (`fly apps create plainpaper-mcp` or edit `app` below before launch).
+app = "plainpaper-mcp"
+primary_region = "yyz"
+
+[build]
+  # Path as seen from the paperwork-suite root (run flyctl there).
+  # If your flyctl resolves this relative to this file's folder
+  # (deploy/) instead, change it to "Dockerfile".
+  dockerfile = "deploy/Dockerfile"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    type = "http"
+    path = "/health"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+
+[env]
+  PORT = "8080"
