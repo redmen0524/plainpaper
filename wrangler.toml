@@ -1,0 +1,8 @@
+# Cloudflare Workers config for the PlainPaper MCP server.
+# The Worker code lives in deploy/cloudflare/worker.js (a faithful port
+# of mcp/server.py). Deployed via Cloudflare's GitHub integration:
+# Workers & Pages -> Create -> connect redmen0524/plainpaper -> the
+# build runs `npx wrangler deploy` with this file.
+name = "plainpaper-mcp"
+main = "deploy/cloudflare/worker.js"
+compatibility_date = "2025-01-01"
