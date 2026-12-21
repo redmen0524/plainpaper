@@ -130,13 +130,14 @@ curl -X POST https://<HOST>/mcp -H 'Content-Type: application/json' \
 
 ## After the endpoint is live — where the URL goes
 
-Replace the placeholder `REPLACE-WITH-DEPLOYED-ENDPOINT` with the
-real host in every place it appears:
+DONE Dec 21, 2026. The live endpoint is
+`https://plainpaper-mcp.redmen0524.workers.dev/mcp` and it is recorded
+in:
 
-1. **ChatGPT packaging** — `packaging/chatgpt/mcp.json`, the `url`
-   field: `https://<HOST>/mcp`.
-2. **Claude connector submission** — the remote server URL field at
-   claude.ai/directory/manage (see `packaging/claude/submission-notes.md`).
+1. **ChatGPT packaging** — `packaging/chatgpt/mcp.json`, the `url` field.
+2. **Claude packaging** — `packaging/claude/.claude-plugin/plugin.json`
+   and `packaging/claude/submission-notes.md`. The connector submission
+   itself takes the URL in the form at claude.ai/directory/manage.
 3. **Muse submission** — the endpoint goes into the technical specs
    step at platform.muse.ai (see `packaging/muse/submission-checklist.md`).
 

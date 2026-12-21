@@ -15,11 +15,10 @@ Status: NOT submitted. Prepared from the Paperwork Suite spec v1
    Submit new → MCP connector.
    Requirements to have ready:
    - Remote HTTPS server URL (the deployed endpoint, not localhost).
-     Until deployment, every packaging file uses the one shared
-     placeholder `https://plainpaper-mcp.redmen0524.workers.dev/mcp`
-     (see `../chatgpt/mcp.json`); at submission time replace
-     `plainpaper-mcp.redmen0524.workers.dev` with the real deployed host
-     everywhere — deploy steps are in `../../deploy/DEPLOY.md`.
+     Deployed Dec 21, 2026 on Cloudflare Workers:
+     `https://plainpaper-mcp.redmen0524.workers.dev/mcp` — the same URL
+     in every packaging file (see `../chatgpt/mcp.json`); deploy record
+     is in `../../deploy/DEPLOY.md`.
    - A title and a read-only or destructive annotation on every tool —
      done: all three tools in `../../mcp/tools.json` carry
      readOnlyHint=true, destructiveHint=false, openWorldHint=false.
